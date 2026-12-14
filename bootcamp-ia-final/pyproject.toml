@@ -1,0 +1,13 @@
+[project]
+name = "bootcamp-ia-final"
+version = "0.1.0"
+description = "Bootcamp IA (Clases 5 + 6): ML clásico con scikit-learn, Gemini con PDFs y bonus con Ollama local."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pandas>=2.2.0",
+    "scikit-learn>=1.5.0",
+    "google-genai>=1.0.0",
+    "python-dotenv>=1.0.1",
+    "rich>=13.9.0",
+]

@@ -1,0 +1,15 @@
+# Entorno virtual
+.venv/
+
+# Caché de Python
+__pycache__/
+*.pyc
+
+# Perfil de Chrome con tu sesión iniciada (¡contiene cookies privadas!)
+chrome_profile/
+
+# Datos extraídos
+data/
+
+# Variables de entorno / secretos
+.env

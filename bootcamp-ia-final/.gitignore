@@ -1,0 +1,16 @@
+# Entorno virtual
+.venv/
+
+# Tu clave de API (¡NUNCA la subas!)
+.env
+
+# Caché de Python
+__pycache__/
+
+# Tus apuntes en PDF (pueden tener copyright o datos personales)
+*.pdf
+
+# Resultados generados por la IA (resultado_estudio.md, etc.)
+*.md
+# ...pero el README sí queremos subirlo
+!README.md
